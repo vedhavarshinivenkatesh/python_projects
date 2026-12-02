@@ -1,0 +1,7 @@
+Example_ID,Technique,Role,Task,Input_Text,Example_Input,Example_Output
+1,Zero-Shot,sentiment analyst,Classify sentiment,The delivery was quick and the service was excellent.,,
+2,One-Shot,sentiment analyst,Classify sentiment,The product stopped working.,Great service,Positive
+3,Few-Shot,sentiment analyst,Classify sentiment,The package arrived today.,,
+4,Role-Based,IT support manager,Assign issue priority,The college portal is unavailable.,,
+5,Role-Based,IT support manager,Assign issue priority,Please update my profile picture.,,
+6,Role-Based,professional communication assistant,Rewrite the message politely,Send me the project file now.,,

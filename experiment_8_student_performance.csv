@@ -1,0 +1,12 @@
+Student_ID,Name,Department,Assignment_Score,Exam_Score
+101,Arun,CSE,85,90
+102,Priya,IT,75,80
+103,Ravi,ECE,60,65
+104,Meena,CSE,,88
+105,Kumar,IT,45,50
+106,Divya,ECE,95,92
+107,Ram,CSE,70,
+108,Anu,IT,55,60
+109,Kavya,,80,85
+110,Rahul,ECE,35,40
+101,Arun,CSE,85,90

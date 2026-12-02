@@ -1,0 +1,6 @@
+Task_ID,Topic,Audience,Task_Description,Requirements
+T01,CSV Data Analysis,Beginner Python students,Calculate the average of a selected CSV column,Validate column name and ignore non-numeric values
+T02,Temperature Conversion,Beginner programmers,Convert Celsius to Fahrenheit,Validate numeric input and round to two decimal places
+T03,Password Validation,College students,Check whether a password meets basic rules,Check minimum length uppercase lowercase digit and special character
+T04,List Statistics,Python learners,Find the minimum maximum and range of a list,Reject empty lists and return results in a dictionary
+T05,Text Analysis,Beginner data analysts,Count total and unique words in a text,Remove punctuation and ignore letter case

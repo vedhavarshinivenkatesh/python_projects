@@ -1,0 +1,19 @@
+Date,Product,Category,Region,Units_Sold,Unit_Price
+2026-01-05,Headphones,Electronics,North,12,1500
+2026-01-12,T-Shirt,Clothing,South,25,500
+2026-01-20,Rice,Grocery,East,40,80
+2026-02-03,Keyboard,Electronics,West,15,1200
+2026-02-14,Jeans,Clothing,North,18,1000
+2026-02-25,Cooking Oil,Grocery,South,35,150
+2026-03-05,Mouse,Electronics,East,30,600
+2026-03-13,Shirt,Clothing,West,28,750
+2026-03-22,Sugar,Grocery,North,50,60
+2026-04-06,Headphones,Electronics,South,20,1500
+2026-04-15,T-Shirt,Clothing,East,32,500
+2026-04-24,Rice,Grocery,West,60,80
+2026-05-04,Keyboard,Electronics,North,22,1200
+2026-05-12,Jeans,Clothing,South,24,1000
+2026-05-23,Cooking Oil,Grocery,East,45,150
+2026-06-06,Mouse,Electronics,West,35,600
+2026-06-17,Shirt,Clothing,North,36,750
+2026-06-26,Sugar,Grocery,South,70,60

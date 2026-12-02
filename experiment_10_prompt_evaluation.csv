@@ -1,0 +1,6 @@
+Prompt_ID,Task,Weak_Prompt,Improved_Prompt
+1,Concept explanation,Explain artificial intelligence.,Act as a teacher for a college student. Explain artificial intelligence in under 100 words with one example.
+2,Email writing,Write an email.,You are a college student. Draft a leave request email in under 80 words with a subject and polite closing.
+3,Report summary,Summarize this report.,Act as a project manager. Summarize the report in five bullet points.
+4,Product comparison,Compare two laptops.,Act as a technology advisor for a college student. Compare two laptops in a table with three criteria.
+5,Code review,Check my code.,You are a Python tutor helping a student with a project. Review the code in under 150 words and provide an example of the corrected code.

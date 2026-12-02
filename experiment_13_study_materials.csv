@@ -1,0 +1,9 @@
+Topic,Concept,Explanation,Keywords,Quiz_Question,Difficulty,Answer
+Python Programming,Lists,A list is an ordered and mutable collection of items in Python.,list lists indexing append mutable,Which method adds an item to the end of a list?,Easy,append()
+Python Programming,Tuples,A tuple is an ordered collection of items that cannot be changed after creation.,tuple tuples immutable indexing,Can a tuple be modified after creation?,Easy,No. Tuples are immutable.
+Python Programming,Dictionaries,A dictionary stores data as key-value pairs and allows access using keys.,dictionary dictionaries key value mapping,How do you access a dictionary value?,Easy,"Use its key, for example data[""name""]."
+Python Programming,Sets,A set is an unordered collection of unique elements.,set sets unique union intersection,Can a set contain duplicate elements?,Easy,No. Sets store unique elements.
+Artificial Intelligence,Machine Learning,Machine learning enables computers to learn patterns from data and make predictions.,machine learning training prediction model,What is the purpose of training a machine learning model?,Medium,To learn patterns from data.
+Data Science,Data Cleaning,"Data cleaning identifies and corrects missing values, duplicate records and inconsistent data.",cleaning missing duplicate median mode preprocessing,Which statistic can fill missing numerical values?,Easy,The median is one possible choice.
+Data Science,Data Visualization,Data visualization presents information using graphs and charts to identify patterns and trends.,visualization matplotlib graph chart plot,Which chart is useful for showing a trend over time?,Easy,A line chart.
+Generative AI,Prompt Engineering,Prompt engineering is the process of designing clear instructions to guide an AI model toward a useful response.,prompt engineering role context constraints examples,What is zero-shot prompting?,Medium,Giving a model a task without providing examples.
